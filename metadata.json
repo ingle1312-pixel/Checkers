@@ -1,0 +1,6 @@
+{
+  "name": "Crown Checkers",
+  "description": "An artisan tabletop Checkers game with smart AI difficulty levels, local pass-and-play, custom rules, and handcrafted board themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
